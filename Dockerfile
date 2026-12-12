@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.14 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15 AS uv
 
 FROM docker.io/library/python:3.15-slim AS build
 COPY --from=uv /uv /usr/local/bin/uv
